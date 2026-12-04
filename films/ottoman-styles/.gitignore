@@ -10,3 +10,5 @@ __pycache__/
 */sfx_cues.json
 */render.log
 */probe.err
+urdu-voices/samples/
+urdu-voices/out/
