@@ -17,7 +17,8 @@ credit and licence yourself from the archive's record page (Library of Congress,
 
 Search tips: Commons search matches file names and descriptions, so search the archive's words
 ("first flight", "Kitty Hawk 1903"), then open the category of a good hit to see its siblings.
-Large originals are fetched as 3200 px renders, which is more than a print on screen ever needs.
+Large originals are fetched as 1920 px renders (a standard Commons thumbnail size; other widths get HTTP 429),
+which is plenty for a print on screen.
 """
 import argparse
 import html
@@ -43,7 +44,7 @@ def api(**params):
                 return json.loads(r.read())
         except urllib.error.HTTPError as e:
             if e.code in (429, 503) and attempt < 3:
-                time.sleep(3 * (attempt + 1)); continue
+                time.sleep(10 * (attempt + 1)); continue
             raise
 
 
@@ -62,7 +63,7 @@ def info(page):
             "desc": g("ImageDescription")[:160]}
 
 
-IIPROP = dict(prop="imageinfo", iiprop="url|size|mime|extmetadata", iiurlwidth=3200)
+IIPROP = dict(prop="imageinfo", iiprop="url|size|mime|extmetadata", iiurlwidth=1920)   # a standard Commons thumbnail step: other widths are rate-limited (HTTP 429)
 
 
 def show(pages):
@@ -85,13 +86,14 @@ def cmd_category(a):
 
 def download(url, dst):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    for attempt in range(4):
+    for attempt in range(6):
         try:
             with urllib.request.urlopen(req, timeout=120) as r:
                 dst.write_bytes(r.read()); return
         except urllib.error.HTTPError as e:
-            if e.code in (429, 503) and attempt < 3:
-                time.sleep(5 * (attempt + 1)); continue
+            if e.code in (429, 503) and attempt < 5:
+                wait = e.headers.get("Retry-After")
+                time.sleep(int(wait) if wait and wait.isdigit() else 10 * (attempt + 1)); continue
             raise
 
 
@@ -113,17 +115,24 @@ def cmd_get(a):
             ok = bool(FREE.search(d["license"] or ""))
             if not ok and not a.allow_nonfree:
                 print(f"{p['id']}: REFUSED, licence {d['license']!r} is not free ({d['source']})"); refused += 1; continue
-            url = d["thumb"] if d["thumb"] and (d["w"] or 0) > 3200 and "svg" not in (d["mime"] or "") else d["url"]
+            url = d["thumb"] if d["thumb"] and (d["w"] or 0) > 1920 and "svg" not in (d["mime"] or "") else d["url"]
             if "svg" in (d["mime"] or ""):
                 url = d["thumb"]
+            elif url == d["url"] and (d["w"] or 0) > 250:
+                # Commons throttles scripted downloads of originals (HTTP 429): take the largest standard thumbnail step
+                step = max(s for s in (250, 330, 500, 960, 1280) if s < d["w"])
+                tp = (api(action="query", titles=title, prop="imageinfo", iiprop="url", iiurlwidth=step).get("query") or {}).get("pages", [])
+                url = ((tp[0].get("imageinfo") or [{}])[0].get("thumburl") if tp else None) or url
             ext = pathlib.Path(urllib.parse.urlparse(url).path).suffix.lower() or ".jpg"
             fname = p["file"] if have and not a.force else f"{p['id']}_{re.sub(r'[^A-Za-z0-9]+', '_', title[5:].rsplit('.', 1)[0])[:48]}{ext}"
             if not have or a.force:
+                time.sleep(1.0)                  # Commons throttles bursts of downloads
                 download(url, dst_dir / fname)   # an existing file only gets its credit and licence filled in
             p.update(file=fname, source=d["source"], credit=p.get("credit") or d["credit"], license=d["license"],
                      license_url=d["license_url"], date=d["date"], license_ok=ok)
             print(f"{p['id']}: {fname}  [{d['license']}]  {p['credit'][:50]}")
-            time.sleep(0.5)
+            (proj / "photos.json").write_text(json.dumps(spec, indent=1, ensure_ascii=False) + "\n")   # a later 429 keeps this one
+            time.sleep(2.0)
         elif p.get("url"):
             ext = pathlib.Path(urllib.parse.urlparse(p["url"]).path).suffix.lower() or ".jpg"
             fname = f"{p['id']}{ext}"

@@ -1,0 +1,18 @@
+{
+ "maps": [
+  {"name": "med",
+   "source": "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json",
+   "object": "countries",
+   "projection": {"type": "equirect", "lon0": 25, "lat0": 37},
+   "clip": [-12, 18, 62, 52],
+   "frame": [-12, 18, 62, 52],
+   "places": {"Constantinople": [41.01, 28.98], "Sogut": [40.02, 30.18], "Vienna": [48.21, 16.37], "Belgrade": [44.79, 20.45],
+              "Buda": [47.50, 19.04], "Basra": [30.51, 47.81], "Algiers": [36.75, 3.06], "Cairo": [30.04, 31.24]}},
+  {"name": "o1400", "source": "assets/data/world_1400.geojson", "keep": ["Ottoman Empire"],
+   "projection": {"type": "equirect", "lon0": 25, "lat0": 37}, "clip": [-12, 18, 62, 52]},
+  {"name": "o1600", "source": "assets/data/world_1600.geojson", "keep": ["Ottoman Empire"],
+   "projection": {"type": "equirect", "lon0": 25, "lat0": 37}, "clip": [-12, 18, 62, 52]},
+  {"name": "o1914", "source": "assets/data/world_1914.geojson", "keep": ["Ottoman Empire"],
+   "projection": {"type": "equirect", "lon0": 25, "lat0": 37}, "clip": [-12, 18, 62, 52]}
+ ]
+}

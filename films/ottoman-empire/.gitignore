@@ -1,0 +1,6 @@
+# rebuilt by fetch_commons.py get, make_map.py, prep_assets.py, the voice scripts and render.py
+__pycache__/
+assets/
+audio/
+out/probe/
+out/*.png
