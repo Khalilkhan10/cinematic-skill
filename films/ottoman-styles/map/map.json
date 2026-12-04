@@ -1,0 +1,160 @@
+{
+ "maps": [
+  {
+   "name": "med",
+   "source": "assets/data/countries-50m.json",
+   "object": "countries",
+   "projection": {
+    "type": "equirect",
+    "lon0": 25,
+    "lat0": 37
+   },
+   "clip": [
+    -12,
+    18,
+    62,
+    52
+   ],
+   "frame": [
+    -12,
+    18,
+    62,
+    52
+   ],
+   "places": {
+    "Constantinople": [
+     41.01,
+     28.98
+    ],
+    "Vienna": [
+     48.21,
+     16.37
+    ],
+    "Malta": [
+     35.9,
+     14.51
+    ],
+    "Basra": [
+     30.51,
+     47.81
+    ],
+    "Algiers": [
+     36.75,
+     3.06
+    ],
+    "Cairo": [
+     30.04,
+     31.24
+    ]
+   }
+  },
+  {
+   "name": "o1400",
+   "source": "assets/data/world_1400.geojson",
+   "keep": [
+    "Ottoman Empire"
+   ],
+   "projection": {
+    "type": "equirect",
+    "lon0": 25,
+    "lat0": 37
+   },
+   "clip": [
+    -12,
+    18,
+    62,
+    52
+   ]
+  },
+  {
+   "name": "o1500",
+   "source": "assets/data/world_1500.geojson",
+   "keep": [
+    "Ottoman Empire"
+   ],
+   "projection": {
+    "type": "equirect",
+    "lon0": 25,
+    "lat0": 37
+   },
+   "clip": [
+    -12,
+    18,
+    62,
+    52
+   ]
+  },
+  {
+   "name": "o1600",
+   "source": "assets/data/world_1600.geojson",
+   "keep": [
+    "Ottoman Empire"
+   ],
+   "projection": {
+    "type": "equirect",
+    "lon0": 25,
+    "lat0": 37
+   },
+   "clip": [
+    -12,
+    18,
+    62,
+    52
+   ]
+  },
+  {
+   "name": "o1700",
+   "source": "assets/data/world_1700.geojson",
+   "keep": [
+    "Ottoman Empire"
+   ],
+   "projection": {
+    "type": "equirect",
+    "lon0": 25,
+    "lat0": 37
+   },
+   "clip": [
+    -12,
+    18,
+    62,
+    52
+   ]
+  },
+  {
+   "name": "o1800",
+   "source": "assets/data/world_1800.geojson",
+   "keep": [
+    "Ottoman Empire"
+   ],
+   "projection": {
+    "type": "equirect",
+    "lon0": 25,
+    "lat0": 37
+   },
+   "clip": [
+    -12,
+    18,
+    62,
+    52
+   ]
+  },
+  {
+   "name": "o1914",
+   "source": "assets/data/world_1914.geojson",
+   "keep": [
+    "Ottoman Empire"
+   ],
+   "projection": {
+    "type": "equirect",
+    "lon0": 25,
+    "lat0": 37
+   },
+   "clip": [
+    -12,
+    18,
+    62,
+    52
+   ]
+  }
+ ]
+}

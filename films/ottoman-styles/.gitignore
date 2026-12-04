@@ -1,0 +1,12 @@
+__pycache__/
+*/assets/
+*/audio/
+*/out/probe/
+*/out/chunks/
+*/out/burn/
+*/out/*.mp4
+*/out/*.png
+*/fonts/
+*/sfx_cues.json
+*/render.log
+*/probe.err

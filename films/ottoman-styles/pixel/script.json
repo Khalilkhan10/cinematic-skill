@@ -1,0 +1,88 @@
+{
+ "title": "The Ottoman Empire, in Stick Figures",
+ "takes": [
+  {
+   "take": "T01_the_city",
+   "lines": [
+    {
+     "id": 1,
+     "text": "In 1453, a twenty-one-year-old sultan set out to take Constantinople.",
+     "spoken": "In fourteen fifty-three, a twenty-one-year-old sultan set out to take Constantinople.",
+     "hero": "stick sultan walks in from the left toward the city walls",
+     "typed": "1453",
+     "gap_after": 0.3
+    },
+    {
+     "id": 2,
+     "text": "Its walls had stood for a thousand years.",
+     "spoken": "Its walls had stood for a thousand years.",
+     "hero": "the walls, tall; the sultan bumps into them",
+     "typed": "1,000 YEARS",
+     "gap_after": 0.3
+    },
+    {
+     "id": 3,
+     "text": "So his men dragged their warships over a hill.",
+     "spoken": "So his men dragged their warships over a hill.",
+     "hero": "three stick men haul a ship up and over a hill",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 4,
+     "text": "The city fell, and the Ottomans had a new capital.",
+     "spoken": "The city fell, and the Ottomans had a new capital.",
+     "hero": "the sultan raises a crescent flag on the city",
+     "typed": "NEW CAPITAL",
+     "gap_after": 0.5
+    }
+   ]
+  },
+  {
+   "take": "T02_rise_and_fall",
+   "lines": [
+    {
+     "id": 5,
+     "text": "At its height, the empire reached across three continents.",
+     "spoken": "At its height, the empire reached across three continents.",
+     "hero": "the empire's outline, c. 1600, draws on; the sultan stands on it",
+     "typed": "EUROPE · ASIA · AFRICA",
+     "gap_after": 0.3
+    },
+    {
+     "id": 6,
+     "text": "Then a defeat at Vienna, and two centuries of decline.",
+     "spoken": "Then a defeat at Vienna, and two centuries of decline.",
+     "hero": "a line chart falls from the 1683 peak; the sultan slumps",
+     "typed": "VIENNA 1683",
+     "gap_after": 0.3
+    },
+    {
+     "id": 7,
+     "text": "In 1922, the last sultan sailed away.",
+     "spoken": "In nineteen twenty-two, the last sultan sailed away.",
+     "hero": "the last sultan in a small ship sails off to the right",
+     "typed": "1922",
+     "gap_after": 0.3
+    },
+    {
+     "id": 8,
+     "text": "It began by dragging ships over a hill. It ended on one.",
+     "spoken": "It began by dragging ships over a hill. It ended on one.",
+     "hero": "pull back: both ships circled",
+     "typed": "",
+     "gap_after": 0.5
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Mehmed II (born 30 March 1432) took Constantinople on 29 May 1453, aged 21.",
+  "The Theodosian land walls were completed about 413 AD, about a thousand years before 1453.",
+  "On 22 April 1453 Ottoman ships were hauled overland behind Galata into the Golden Horn.",
+  "Constantinople became the Ottoman capital after 1453.",
+  "At its height (16th-17th c.) the empire held territory in Europe, Asia and Africa.",
+  "The 1683 defeat at Vienna was followed by long territorial decline (Karlowitz 1699 onward), into the 19th and early 20th centuries.",
+  "Mehmed VI, the last sultan, left Istanbul aboard HMS Malaya on 17 November 1922."
+ ]
+}

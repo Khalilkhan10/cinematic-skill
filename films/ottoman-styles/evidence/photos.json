@@ -1,0 +1,126 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Theodosian land walls of Constantinople today",
+   "kind": "photo",
+   "commons": "File:Theodosian Walls of Constantinople, Istanbul (24053561188).jpg",
+   "file": "P01_Theodosian_Walls_of_Constantinople_Istanbul_2405.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Theodosian_Walls_of_Constantinople,_Istanbul_(24053561188).jpg",
+   "credit": "Carole Raddato from FRANKFURT, Germany",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2017-10-21 14:40",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "Mehmed II, portrait by Gentile Bellini, 1480",
+   "kind": "photo",
+   "commons": "File:Bellini, Gentile - Portrait of Mehmed II - National Gallery, London.jpg",
+   "file": "P02_Bellini_Gentile_Portrait_of_Mehmed_II_National_G.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Bellini,_Gentile_-_Portrait_of_Mehmed_II_-_National_Gallery,_London.jpg",
+   "credit": "Gentile Bellini",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "1480",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "Mehmed II entering Constantinople, painting by Fausto Zonaro (c. 1903)",
+   "kind": "photo",
+   "commons": "File:Zonaro GatesofConst.jpg",
+   "file": "P03_Zonaro_GatesofConst.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Zonaro_GatesofConst.jpg",
+   "credit": "Fausto Zonaro",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "2017-07-31 14:21:41",
+   "license_ok": true
+  },
+  {
+   "id": "P04",
+   "what": "Osman I, Ottoman miniature, c. 1674 (imagined portrait)",
+   "kind": "photo",
+   "commons": "File:Sultans of the Ottoman Empire - Suleyman Shah - Ertuğrul - Osman I.jpeg",
+   "file": "P04_Sultans_of_the_Ottoman_Empire_Suleyman_Shah_Ertu.jpeg",
+   "source": "https://commons.wikimedia.org/wiki/File:Sultans_of_the_Ottoman_Empire_-_Suleyman_Shah_-_Ertu%C4%9Frul_-_Osman_I.jpeg",
+   "credit": "Unknown artistUnknown artist",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "circa 1674date QS:P571,+1674-00-00T00:00:00Z/9,P1480,Q5727902",
+   "license_ok": true
+  },
+  {
+   "id": "P05",
+   "what": "Suleiman the Magnificent, circle of Titian, 1530s",
+   "kind": "photo",
+   "commons": "File:Suleiman the Magnificent of the Ottoman Empire.jpg",
+   "file": "P05_Suleiman_the_Magnificent_of_the_Ottoman_Empire.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Suleiman_the_Magnificent_of_the_Ottoman_Empire.jpg",
+   "credit": "Circle of Titian",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "1530sdate QS:P,+1530-00-00T00:00:00Z/8",
+   "license_ok": true
+  },
+  {
+   "id": "P06",
+   "what": "Suleymaniye Mosque, Istanbul, 2025",
+   "kind": "photo",
+   "commons": "File:Süleymaniye Mosque, 22 January 2025.jpg",
+   "file": "P06_S_leymaniye_Mosque_22_January_2025.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:S%C3%BCleymaniye_Mosque,_22_January_2025.jpg",
+   "credit": "Dr.Suskun",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2025-01-22 12:28:08",
+   "license_ok": true
+  },
+  {
+   "id": "P07",
+   "what": "The Battle of Vienna, 1683, painting by Frans Geffels",
+   "kind": "photo",
+   "commons": "File:Vienna Battle 1683.jpg",
+   "file": "P07_Vienna_Battle_1683.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Vienna_Battle_1683.jpg",
+   "credit": "Frans Geffels",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "between 1683 and 1694date QS:P571,+1650-00-00T00:00:00Z/7,P1319,+1683-00-00T00:00:00Z/9,P1326,+1694-00-00T00:00:00Z/9",
+   "license_ok": true
+  },
+  {
+   "id": "P08",
+   "what": "'The sick man of Europe is being doctored at last', cartoon by J. M. Staniforth, 1898",
+   "kind": "paper",
+   "commons": "File:The sick man of Europe is being doctored at last - JM Staniforth.png",
+   "file": "P08_The_sick_man_of_Europe_is_being_doctored_at_last.png",
+   "source": "https://commons.wikimedia.org/wiki/File:The_sick_man_of_Europe_is_being_doctored_at_last_-_JM_Staniforth.png",
+   "credit": "Joseph Morewood Staniforth",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "1898-10-01",
+   "license_ok": true
+  },
+  {
+   "id": "P09",
+   "what": "Sultan Mehmed VI, photo by George Grantham Bain, 1918",
+   "kind": "photo",
+   "commons": "File:Sultan Mehmed VI of the Ottoman Empire.jpg",
+   "file": "P09_Sultan_Mehmed_VI_of_the_Ottoman_Empire.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Sultan_Mehmed_VI_of_the_Ottoman_Empire.jpg",
+   "credit": "George Grantham Bain",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "1918date QS:P571,+1918-00-00T00:00:00Z/9",
+   "license_ok": true
+  }
+ ],
+ "recreations": [],
+ "notes": [
+  "Empire extents (c. 1400, c. 1600, 1914) from aourednik/historical-basemaps (GPL-3.0), approximate."
+ ]
+}
