@@ -1,0 +1,89 @@
+{
+ "title": "سلطنتِ عثمانیہ، آبی رنگوں میں",
+ "language": "ur",
+ "note": "Urdu version of ../watercolour (same scene). 'text' is the caption, 'spoken' is what Kokoro reads (numbers written out). 'en' is the English line it replaces. 'deva' is the same Urdu sentence spelt in Devanagari: Kokoro's Hindi voice (hm_omega) reads its Hindi phonemes ('phonemes', hand-fixed in lines 1 and 7) more cleanly than espeak's Urdu rules.",
+ "takes": [
+  {
+   "take": "T01_the_city",
+   "lines": [
+    {
+     "id": 1,
+     "en": "In 1453, a twenty-one-year-old sultan set out to take Constantinople.",
+     "text": "1453 میں، ایک اکیس سالہ سلطان قسطنطنیہ فتح کرنے نکلا۔",
+     "spoken": "چودہ سو ترپن میں، ایک اکیس سالہ سلطان قسطنطنیہ فتح کرنے نکلا۔",
+     "gap_after": 0.3,
+     "deva": "चौदह सौ तिरपन में, एक इक्कीस साला सुल्तान क़ुस्तुन्तुनिया फ़तह करने निकला।",
+     "phonemes": "cˈɔːdəh sˈɔː tˈɪɾəpˌən mˈẽː, ˈeːk ɪkːˈiːs sˈaːlaː sʊltˈaːn qʊstʊntˈuːnɪjaː fˈʌth kˈʌɾnˌeː nˈɪklˌaː"
+    },
+    {
+     "id": 2,
+     "en": "Its walls had stood for a thousand years.",
+     "text": "اس شہر کی فصیلیں ایک ہزار سال سے کھڑی تھیں۔",
+     "spoken": "اس شہر کی فصیلیں ایک ہزار سال سے کھڑی تھیں۔",
+     "gap_after": 0.3,
+     "deva": "इस शहर की फ़सीलें एक हज़ार साल से खड़ी थीं।",
+     "phonemes": "ˈɪs ʃˈʌhəɾ ki fəsˈiːlẽː ˈeːk həzˈaːɾ sˈaːl seː kʰˈʌr.i tʰĩ"
+    },
+    {
+     "id": 3,
+     "en": "So his men dragged their warships over a hill.",
+     "text": "تو اس کے سپاہیوں نے اپنے جنگی جہاز ایک پہاڑی کے اوپر سے گھسیٹے۔",
+     "spoken": "تو اس کے سپاہیوں نے اپنے جنگی جہاز ایک پہاڑی کے اوپر سے گھسیٹے۔",
+     "gap_after": 0.3,
+     "deva": "तो उसके सिपाहियों ने अपने जंगी जहाज़ एक पहाड़ी के ऊपर से घसीटे।",
+     "phonemes": "tˈoː ˌʊskˌeː sɪpˈaːhɪjˌõ nˈeː ˈʌpnˌeː ɟˈʌŋɡi ɟəhˈaːz ˈeːk pəhˈaːr.i keː ˈupəɾ seː ɡʰəsˈiːʈeː"
+    },
+    {
+     "id": 4,
+     "en": "The city fell, and the Ottomans had a new capital.",
+     "text": "شہر فتح ہوا، اور عثمانیوں کو نیا دارالحکومت مل گیا۔",
+     "spoken": "شہر فتح ہوا، اور عثمانیوں کو نیا دارالحکومت مل گیا۔",
+     "gap_after": 0.5,
+     "deva": "शहर फ़तह हुआ, और उस्मानियों को नया दारुल हुकूमत मिल गया।",
+     "phonemes": "ʃˈʌhəɾ fˈʌtəh hˈʊaː, ɔːɾ ʊsmˈaːnɪjˌõ koː nˈʌjaː dˈaːɾʊl hʊkˈuːmət mˈɪl ɡˈʌjaː"
+    }
+   ]
+  },
+  {
+   "take": "T02_the_empire",
+   "lines": [
+    {
+     "id": 5,
+     "en": "At its height, the empire reached across three continents.",
+     "text": "اپنے عروج پر، یہ سلطنت تین براعظموں تک پھیلی ہوئی تھی۔",
+     "spoken": "اپنے عروج پر، یہ سلطنت تین براعظموں تک پھیلی ہوئی تھی۔",
+     "gap_after": 0.3,
+     "deva": "अपने उरूज पर, ये सल्तनत तीन बर्रे आज़मों तक फैली हुई थी।",
+     "phonemes": "ˈʌpnˌeː ʊɾˈuːɟ pˈʌɾ, jeː sˈʌltənˌət tˈiːn bˈʌrɾeː ˈaːzmˌõ tˌək pʰˈɛːli hˈʊi tʰi"
+    },
+    {
+     "id": 6,
+     "en": "Then a defeat at Vienna, and two centuries of decline.",
+     "text": "پھر ویانا میں شکست ہوئی، اور دو صدیوں کا زوال شروع ہوا۔",
+     "spoken": "پھر ویانا میں شکست ہوئی، اور دو صدیوں کا زوال شروع ہوا۔",
+     "gap_after": 0.3,
+     "deva": "फिर वियाना में शिकस्त हुई, और दो सदियों का ज़वाल शुरू हुआ।",
+     "phonemes": "pʰˈɪɾ ʋɪjˈaːnaː mẽː ʃɪkˈʌst hˈʊi, ɔːɾ dˈoː sˈʌdɪjˌõ kaː zəʋˈaːl ʃˈʊɾuː hˈʊaː"
+    },
+    {
+     "id": 7,
+     "en": "In 1922, the last sultan sailed away.",
+     "text": "1922 میں، آخری سلطان جہاز میں بیٹھ کر رخصت ہو گیا۔",
+     "spoken": "انیس سو بائیس میں، آخری سلطان جہاز میں بیٹھ کر رخصت ہو گیا۔",
+     "gap_after": 0.3,
+     "deva": "उन्नीस सौ बाईस में, आख़िरी सुल्तान जहाज़ में बैठ कर रुख़सत हो गया।",
+     "phonemes": "ʊnnˈiːs sˈɔː baːˈiːs mˈẽː, ˈaːkʰɾiː sʊltˈaːn ɟəhˈaːz mẽː bˈɛːʈʰ kˈʌɾ ɾˈʊxəsˌət hoː ɡˈʌjaː"
+    },
+    {
+     "id": 8,
+     "en": "It began by dragging ships over a hill. It ended on one.",
+     "text": "اس کی شروعات پہاڑی پر جہاز گھسیٹنے سے ہوئی تھی، اور خاتمہ بھی ایک جہاز پر ہوا۔",
+     "spoken": "اس کی شروعات پہاڑی پر جہاز گھسیٹنے سے ہوئی تھی، اور خاتمہ بھی ایک جہاز پر ہوا۔",
+     "gap_after": 0.5,
+     "deva": "इसकी शुरुआत पहाड़ी पर जहाज़ घसीटने से हुई थी, और ख़ात्मा भी एक जहाज़ पर हुआ।",
+     "phonemes": "ˈɪskˌi ʃˌʊɾʊˈaːt pəhˈaːr.i pˈʌɾ ɟəhˈaːz ɡʰəsˈiːʈnˌeː seː hˈʊi tʰi, ɔːɾ xˈaːtmaː bʰˈi ˈeːk ɟəhˈaːz pˈʌɾ hˈʊaː"
+    }
+   ]
+  }
+ ]
+}
