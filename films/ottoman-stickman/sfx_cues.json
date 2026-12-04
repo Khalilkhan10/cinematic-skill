@@ -1,0 +1,94 @@
+{
+ "duration": 32.384,
+ "cues": [
+  {
+   "type": "impact",
+   "t": 1.003,
+   "gain": 0.5
+  },
+  {
+   "type": "impact",
+   "t": 7.149,
+   "gain": 0.7
+  },
+  {
+   "type": "ticks",
+   "t": 8.266,
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "t": 9.4,
+   "gain": 0.61
+  },
+  {
+   "type": "whoosh",
+   "t": 12.633,
+   "gain": 0.62
+  },
+  {
+   "type": "drop",
+   "t": 13.382,
+   "gain": 0.7
+  },
+  {
+   "type": "whoosh",
+   "t": 16.1,
+   "gain": 0.8
+  },
+  {
+   "type": "pencil",
+   "t": 16.646,
+   "gain": 0.8,
+   "dur": 1.4
+  },
+  {
+   "type": "whoosh",
+   "t": 19.533,
+   "gain": 0.65
+  },
+  {
+   "type": "snip",
+   "t": 20.236,
+   "gain": 0.7
+  },
+  {
+   "type": "drop",
+   "t": 22.033,
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "t": 22.9,
+   "gain": 0.64
+  },
+  {
+   "type": "impact",
+   "t": 23.283,
+   "gain": 0.5
+  },
+  {
+   "type": "whoosh",
+   "t": 26.333,
+   "gain": 0.8
+  },
+  {
+   "type": "pencil",
+   "t": 27.386,
+   "gain": 0.6,
+   "dur": 0.6
+  },
+  {
+   "type": "pencil",
+   "t": 29.319,
+   "gain": 0.6,
+   "dur": 0.6
+  },
+  {
+   "type": "impact",
+   "t": 30.084,
+   "gain": 0.6
+  }
+ ],
+ "room_tone": []
+}
