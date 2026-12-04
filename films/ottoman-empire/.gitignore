@@ -4,3 +4,4 @@ assets/
 audio/
 out/probe/
 out/*.png
+out/chunks/
